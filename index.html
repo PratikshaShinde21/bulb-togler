@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Bulb-togler</title>
+</head>
+<body>
+    <img src="./bulb-off.png" alt="bulb image" id="bulb" height="400">
+
+    <br><br>
+    <!--  single button for both on and off -->
+    <button type="button" onclick="bulbOn()">On</button>
+    <button type="button" onclick="bulbOff()">Off</button>
+
+    <!-- or we can use a single button for both on and off -->
+    <button type="button" onclick="toggleBulb()">Toggle</button>
+
+    <script>
+        const bulbEle = document.getElementById("bulb");
+
+        // seperate buttons for on and off
+        function bulbOn(){
+            bulbEle.src = "bulb-on.png"
+        }
+
+        function bulbOff(){
+            bulbEle.src = "bulb-off.png"
+        }
+
+        // single Toggle button for both on and off 
+        let state = false;
+        function toggleBulb(){
+            if(state == false){
+                bulbEle.src = "bulb-on.png"
+                state = true;
+            }
+            else{
+                bulbEle.src = "bulb-off.png"
+                state = false;
+            }
+
+        }
+    </script>
+    
+</body>
+</html>
